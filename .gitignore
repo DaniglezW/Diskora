@@ -1,0 +1,7 @@
+/target/
+/dist/
+*.exe
+*.pdb
+*.ilk
+Thumbs.db
+Desktop.ini
